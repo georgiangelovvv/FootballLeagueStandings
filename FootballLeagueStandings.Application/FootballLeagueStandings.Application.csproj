@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net5.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FootballLeagueStandings.Domain\FootballLeagueStandings.Domain.csproj" />
+    <ProjectReference Include="..\FootballLeagueStandings.Infrastructure\FootballLeagueStandings.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
